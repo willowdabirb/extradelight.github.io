@@ -6,11 +6,17 @@
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
+    <header class="navBar">
+        <a class="nav selectedPage" href="index.html">Home</a>
+        <a class="nav" href="workstations.html">Workstations</a>
+        <a class="nav" href="crops.html">Crops</a>
+    </header>
+    <br>
     <main>
-        <header>
+        <div class="title">
             <h1>Welcome to the Extra Delight wiki!</h1>
             <img class="right" id="headerImage" src="extradelightlogo.png", width="150">
-        </header>
+        </div>
         <hr>
         <blockquote>"Extra Delight is a mod that vigorously expands upon farming and cooking in Farmer's Delight." - Blurb from the mod page</blockquote>
 
@@ -81,28 +87,28 @@
         <div class="moreText">
             <h1>Credits</h1>
         </div>
-            <table>
+            <table id="credits">
                 <thead></thead>
                 <tbody>
                     <tr>
-                        <td>Lance5057</td>
-                        <td>Robynstar</td>
-                        <td>Skysom</td>
+                        <td class="creds">Lance5057</td>
+                        <td class="creds">Robynstar</td>
+                        <td class="creds">Skysom</td>
                     </tr>
                     <tr>
-                        <td>FreneticScribbler</td>
-                        <td>Alan199921</td>
-                        <td>DivineAspect</td>
+                        <td class="creds">FreneticScribbler</td>
+                        <td class="creds">Alan199921</td>
+                        <td class="creds">DivineAspect</td>
                     </tr>
                     <tr>
-                        <td>Belathus</td>
-                        <td>RoyalJelly</td>
-                        <td>ParadigmOne</td>
+                        <td class="creds">Belathus</td>
+                        <td class="creds">RoyalJelly</td>
+                        <td class="creds">ParadigmOne</td>
                     </tr>
                     <tr>
-                        <td>willowdabirb</td>
-                        <td></td>
-                        <td></td>
+                        <td class="creds">willowdabirb</td>
+                        <td class="creds"></td>
+                        <td class="creds"></td>
                     </tr>
                 </tbody>
             </table>
@@ -119,7 +125,7 @@
 <script src="https://code.jquery.com/jquery.js"></script>
 <script>
 	$(document).ready(function(){ 	
-        $("dd").slideUp();
+        $("dd").hide();
         $("dt").click(function(){
             $(this).next().slideToggle();
         })

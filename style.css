@@ -20,11 +20,13 @@ border-style:solid;} */
     h1, #mainImage { animation: none; }
 }
 
-body {
+body,footer {
     background-image:url(modImages/house.png);
     background-size:cover;
     background-attachment: fixed;
     font-family:'Minecraft', Courier, monospace;
+    padding:0;
+    margin:0;
 }
 h1 {
     float:left;
@@ -50,20 +52,21 @@ a:hover {
 p, ul {
     font-size: medium;
 }
-header {
-    display:flex;
-    width:100%;
-    gap:100px;
-    justify-content: space-between;
-}
 b {
     color:gold;
 }
 table {
-    width:100%;
+    width:80%;
     margin:15px;
+    border-collapse:collapse;
 }
 td {
+    padding:10px;
+    border:1px solid gray;
+}
+th {
+    text-align:left;
+    border-bottom:3px double rgb(79, 79, 79);
     padding:5px;
 }
 dt {
@@ -97,10 +100,12 @@ main {
     color:white;
     width:1000px;
     margin:auto;
-    background-color:rgba(0, 0, 0, 0.65);
+    background-color:rgba(0, 0, 0, 0.75);
     padding:4%;
     border-radius:15px;
     height:max-content;
+    margin-bottom:30px;
+    margin-top:60px;
 }
 
 /* classes */
@@ -198,6 +203,44 @@ main {
 .textcolumn {
     width:73%;
 }
+.icon {
+    filter:drop-shadow(0px 1px 5px rgba(239, 239, 239, 0.701));
+}
+.navBar {
+    background-color:rgb(70, 31, 13);
+    width:100%;
+    display:flex;
+    padding:20px;
+    padding-left:40px;
+    position:fixed;
+    align-items:center;
+    gap:30px;
+    z-index:99;
+}
+.nav {
+    color:white;
+    text-align:center;
+    width:max-content;
+}
+.nav:hover {
+    text-align:center;
+    color:white;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
+.selectedPage {
+    font-weight:bold;
+}
+.title {
+    display:flex;
+    width:100%;
+    gap:100px;
+    justify-content: space-between;
+}
+.creds {
+    border:none;
+}
+
 
 
 /* tags */ 
@@ -220,4 +263,9 @@ main {
     background-color:rgba(0, 0, 0, 0.605);
     padding:2%;
     margin:auto;
+}
+#credits {
+    width:100%;
+    margin:15px;
+    border:none;
 }
